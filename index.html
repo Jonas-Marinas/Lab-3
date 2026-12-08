@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>PC Parts Price Bot</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root {
+    --bg: var(--tg-theme-bg-color, #ffffff);
+    --text: var(--tg-theme-text-color, #1b1b1f);
+    --hint: var(--tg-theme-hint-color, #8a8a93);
+    --link: var(--tg-theme-link-color, #2a7de1);
+    --btn: var(--tg-theme-button-color, #2a7de1);
+    --btn-text: var(--tg-theme-button-text-color, #ffffff);
+    --card: var(--tg-theme-secondary-bg-color, #f2f3f5);
+    --good: #1f9d55;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 12px 14px 90px; background: var(--bg); color: var(--text);
+         font: 15px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  h1 { font-size: 19px; margin: 4px 0 2px; }
+  .sub { color: var(--hint); font-size: 13px; margin-bottom: 12px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
+  .tab { flex: 1; padding: 9px; border: 0; border-radius: 10px; background: var(--card);
+         color: var(--text); font-weight: 600; font-size: 14px; cursor: pointer; }
+  .tab.active { background: var(--btn); color: var(--btn-text); }
+  input[type=search] { width: 100%; padding: 10px 12px; border-radius: 10px; border: 0;
+         background: var(--card); color: var(--text); font-size: 15px; margin-bottom: 10px; }
+  .card { background: var(--card); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; }
+  .card h3 { font-size: 15px; margin: 0 0 2px; }
+  .cat { color: var(--hint); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 14px; }
+  td { padding: 4px 0; }
+  td.price { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.best td { color: var(--good); font-weight: 700; }
+  .otitle { color: var(--hint); font-size: 11px; font-weight: 400; line-height: 1.25; }
+  td.price { vertical-align: top; white-space: nowrap; padding-left: 8px; }
+  tr.oos td { color: var(--hint); text-decoration: line-through; }
+  label { display: block; font-weight: 600; margin: 10px 0 4px; }
+  select { width: 100%; padding: 9px 10px; border-radius: 10px; border: 0;
+           background: var(--card); color: var(--text); font-size: 14px; }
+  .line { display: flex; justify-content: space-between; font-size: 13px; color: var(--hint); margin-top: 3px; }
+  .total { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px; background: var(--bg);
+           border-top: 1px solid var(--card); display: flex; justify-content: space-between;
+           align-items: center; font-size: 17px; font-weight: 700; }
+  .hidden { display: none; }
+  .empty { color: var(--hint); text-align: center; padding: 20px; }
+  #fallbackSend { padding: 9px 14px; border: 0; border-radius: 10px; background: var(--btn);
+                  color: var(--btn-text); font-weight: 600; font-size: 14px; }
+</style>
+</head>
+<body>
+  <h1>🖥 PC Parts Price Bot</h1>
+  <div class="sub" id="updated">Loading prices…</div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="compare">🔎 Compare</button>
+    <button class="tab" data-tab="build">🛠 Build a PC</button>
+  </div>
+
+  <section id="compare">
+    <input type="search" id="search" placeholder="Search parts, e.g. 4070, ryzen, ddr5…">
+    <div id="results"></div>
+  </section>
+
+  <section id="build" class="hidden">
+    <div id="buildForm"></div>
+  </section>
+
+  <div class="total hidden" id="totalBar">
+    <span>Total: <span id="total">0,00 €</span></span>
+    <button id="fallbackSend" class="hidden">Send to bot</button>
+  </div>
+
+<script>
+  const tg = window.Telegram ? window.Telegram.WebApp : null;
+  const inTelegram = !!(tg && tg.initData !== undefined && tg.platform !== "unknown");
+  if (tg) { tg.ready(); tg.expand(); }
+
+  let catalog = null;
+  const selection = {};  // category -> part id
+
+  const fmt = v => v.toLocaleString("lt-LT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  const sortOffers = offers => [...offers].sort((a, b) => (a.in_stock === b.in_stock ? 0 : a.in_stock ? -1 : 1) || a.price - b.price);
+  const best = part => sortOffers(part.offers)[0];
+  const norm = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
+  const escapeHtml = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  // ---------- Compare tab ----------
+  function renderCompare(query = "") {
+    const q = norm(query);
+    const words = query.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).map(norm);
+    const parts = catalog.parts.filter(p => {
+      const hay = norm(p.name + " " + (p.keywords || []).join(" ") + " " + p.category);
+      return !q || hay.includes(q) || words.every(w => hay.includes(w));
+    });
+    const box = document.getElementById("results");
+    if (!parts.length) { box.innerHTML = '<div class="empty">No parts found 😢</div>'; return; }
+    box.innerHTML = parts.map(p => {
+      const offers = sortOffers(p.offers);
+      const rows = offers.map((o, i) => `
+        <tr class="${i === 0 ? "best" : ""} ${o.in_stock ? "" : "oos"}">
+          <td>${i === 0 ? "🏆 " : ""}${escapeHtml(o.shop)}${o.title ? `<div class="otitle">${escapeHtml(o.title)}</div>` : ""}</td>
+          <td class="price">${fmt(o.price)}</td>
+        </tr>`).join("");
+      return `<div class="card"><div class="cat">${escapeHtml(p.category)}</div>
+              <h3>${escapeHtml(p.name)}</h3><table>${rows}</table></div>`;
+    }).join("");
+  }
+
+  // ---------- Build tab ----------
+  function categories() { return [...new Set(catalog.parts.map(p => p.category))]; }
+
+  function renderBuild() {
+    const form = document.getElementById("buildForm");
+    form.innerHTML = categories().map(cat => {
+      const options = catalog.parts.filter(p => p.category === cat)
+        .map(p => `<option value="${p.id}">${escapeHtml(p.name)} · ${fmt(best(p).price)}</option>`).join("");
+      return `<label>${escapeHtml(cat)}</label>
+              <select data-cat="${escapeHtml(cat)}"><option value="">Not needed</option>${options}</select>
+              <div class="line" id="line-${escapeHtml(cat)}"></div>`;
+    }).join("");
+    form.querySelectorAll("select").forEach(sel => sel.addEventListener("change", () => {
+      selection[sel.dataset.cat] = sel.value;
+      updateTotal();
+    }));
+  }
+
+  function chosenParts() {
+    return Object.values(selection).filter(Boolean).map(id => catalog.parts.find(p => p.id === id));
+  }
+
+  function updateTotal() {
+    for (const cat of categories()) {
+      const id = selection[cat];
+      const line = document.getElementById("line-" + cat);
+      if (!id) { line.textContent = ""; continue; }
+      const b = best(catalog.parts.find(p => p.id === id));
+      line.innerHTML = `<span>Cheapest at ${escapeHtml(b.shop)}</span><span>${fmt(b.price)}</span>`;
+    }
+    const parts = chosenParts();
+    const total = parts.reduce((sum, p) => sum + best(p).price, 0);
+    document.getElementById("total").textContent = fmt(total);
+
+    if (tg && tg.MainButton) {
+      if (parts.length) {
+        tg.MainButton.setText(`Send build to bot (${fmt(total)})`);
+        tg.MainButton.show();
+      } else {
+        tg.MainButton.hide();
+      }
+    }
+  }
+
+  function sendBuild() {
+    const ids = chosenParts().map(p => p.id);
+    if (!ids.length) return;
+    const payload = JSON.stringify({ type: "build", ids });
+    if (tg && inTelegram) {
+      tg.sendData(payload);  // closes the Mini App and sends a web_app_data message to the bot
+    } else {
+      alert("Open this page from the bot's “Build a PC” button to send the build.\n\n" + payload);
+    }
+  }
+
+  // ---------- Tabs ----------
+  document.querySelectorAll(".tab").forEach(btn => btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b === btn));
+    const isBuild = btn.dataset.tab === "build";
+    document.getElementById("compare").classList.toggle("hidden", isBuild);
+    document.getElementById("build").classList.toggle("hidden", !isBuild);
+    document.getElementById("totalBar").classList.toggle("hidden", !isBuild);
+    if (tg && tg.MainButton) { isBuild ? updateTotal() : tg.MainButton.hide(); }
+    if (tg && tg.HapticFeedback) tg.HapticFeedback.selectionChanged();
+  }));
+
+  document.getElementById("search").addEventListener("input", e => renderCompare(e.target.value));
+  document.getElementById("fallbackSend").addEventListener("click", sendBuild);
+  if (tg && tg.MainButton) tg.MainButton.onClick(sendBuild);
+  if (!inTelegram) document.getElementById("fallbackSend").classList.remove("hidden");
+
+  // ---------- Load data ----------
+  fetch("prices.json", { cache: "no-store" })
+    .then(r => r.json())
+    .then(data => {
+      catalog = data;
+      document.getElementById("updated").textContent =
+        `${data.parts.length} parts · ${Object.keys(data.shops).join(", ")} · updated ${data.updated}`;
+      renderCompare();
+      renderBuild();
+    })
+    .catch(() => {
+      document.getElementById("updated").textContent = "Could not load prices.json";
+    });
+</script>
+</body>
+</html>

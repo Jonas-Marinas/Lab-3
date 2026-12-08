@@ -1,0 +1,2829 @@
+{
+ "updated": "2026-12-07",
+ "note": "Real prices collected by hand from the shops' public category pages (first pages, popular items). Each offer has its own 'checked' date. Prices change daily.",
+ "shops": {
+  "ITwork": "https://itwork.lt",
+  "RPC.lt": "https://rpc.lt",
+  "Varle.lt": "https://www.varle.lt"
+ },
+ "parts": [
+  {
+   "id": "cpu-amd-ryzen-5-5600",
+   "category": "CPU",
+   "name": "AMD Ryzen 5 5600 (AM4)",
+   "keywords": [
+    "r5 5600"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])5600(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 119.99,
+     "title": "Procesorius AMD Ryzen 5 5600 3,5 GHz 6 branduoliai 32 MB L3 Socket AM4",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 120.7,
+     "title": "AMD Ryzen 5 5600 processor",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 111.65,
+     "title": "AMD Ryzen 5 5600 (3.6/4.2GHz, 36MB, 65W, AM4) Tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-5-5600x",
+   "category": "CPU",
+   "name": "AMD Ryzen 5 5600X (AM4)",
+   "keywords": [
+    "r5 5600x",
+    "5600x"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])5600x(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 122.32,
+     "title": "AMD Ryzen 5 5600X, 6 branduoliai, 3,7 GHz, AM4",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 122.8,
+     "title": "CPU AMD Ryzen 5 5600X Vermeer AM4 OEM 100-000000065",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 125.05,
+     "title": "Procesorius AMD Ryzen 5 5600X, 3.7 GHz, AM4, 32MB/TRAY",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-7-5700x",
+   "category": "CPU",
+   "name": "AMD Ryzen 7 5700X (AM4)",
+   "keywords": [
+    "r7 5700x",
+    "5700x"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])5700x(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 155.99,
+     "title": "Procesorius AMD Ryzen 7 5700X 3,4 GHz 8 branduoliai 32 MB L3 lizdas AM4",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 149.9,
+     "title": "CPU AMD Ryzen 7 5700X Vermeer AM4 OEM 100-000000926",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 152.35,
+     "title": "Procesorius AMD Ryzen 7 5700X, 3.4 GHz, 32 MB L3, be dėžutės",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-7-5800x3d",
+   "category": "CPU",
+   "name": "AMD Ryzen 7 5800X3D (AM4)",
+   "keywords": [
+    "r7 5800x3d",
+    "5800x3d"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])5800x3d(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 369.99,
+     "title": "AMD Ryzen 7 5800X3D 3,4GHz 96MB AM4 Box 100-100000651POF",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 372.9,
+     "title": "AMD Ryzen 7 5800X3D 3.4 GHz 96 MB AM4 Box 100-100000651POF",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 369.3,
+     "title": "Procesorius AMD Ryzen 7 5800X3D 3.4 GHz 96 MB L3 Box",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-5-7500f",
+   "category": "CPU",
+   "name": "AMD Ryzen 5 7500F (AM5)",
+   "keywords": [
+    "r5 7500f",
+    "7500f"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])7500f(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 134.99,
+     "title": "AMD AM5 Ryzen 5 7500F Tray 3,7 GHz 6 branduoliai",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 134.6,
+     "title": "AMD Ryzen 5 7500F processor",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 135.17,
+     "title": "Procesorius AMD Ryzen 5 7500F 3,70 GHz AM5 - tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-5-7600x",
+   "category": "CPU",
+   "name": "AMD Ryzen 5 7600X (AM5)",
+   "keywords": [
+    "r5 7600x",
+    "7600x"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])7600x(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 168.99,
+     "title": "AMD Ryzen 5 7600X 4,7 GHz 6 branduoliai AM5 (box)",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 160.2,
+     "title": "Procesorius AMD Ryzen 5 7600X, AM5, 4.7 GHz, 6C/12T, 105W",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-7-7700",
+   "category": "CPU",
+   "name": "AMD Ryzen 7 7700 (AM5)",
+   "keywords": [
+    "r7 7700"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])7700(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 186.99,
+     "title": "Procesorius AMD Ryzen 7 7700 3.8 GHz 8 branduoliai AM5",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 188.8,
+     "title": "AMD Ryzen 7 7700 processor",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-7-7800x3d",
+   "category": "CPU",
+   "name": "AMD Ryzen 7 7800X3D (AM5)",
+   "keywords": [
+    "r7 7800x3d",
+    "7800x3d"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])7800x3d(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 298.99,
+     "title": "Procesorius AMD Ryzen 7 7800X3D 4,2–5,0 GHz, 96 MB, AM5, OEM",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 295.7,
+     "title": "CPU AMD Ryzen 7 7800X3D Raphael AM5 OEM 100-000000910",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 298.44,
+     "title": "Procesorius AMD AM5 Ryzen 7 7800X3D 4,2 GHz 96 MB 120 W/TRAY",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-7-8700g",
+   "category": "CPU",
+   "name": "AMD Ryzen 7 8700G (AM5)",
+   "keywords": [
+    "r7 8700g",
+    "8700g",
+    "apu"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])8700g(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 280.99,
+     "title": "AMD Ryzen 7 8700G su AI, 5,10 GHz, 8 branduoliai, AM5",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 231.74,
+     "title": "AMD Ryzen 7 8700G (3.8/5.1GHz, 24MB, 65W, AM5) dėžutė",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-5-9600x",
+   "category": "CPU",
+   "name": "AMD Ryzen 5 9600X (AM5)",
+   "keywords": [
+    "r5 9600x",
+    "9600x"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])9600x(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 174.38,
+     "title": "Procesorius AMD Ryzen 5 9600X 3,9 GHz 6 branduoliai AM5",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 187.3,
+     "title": "AMD Ryzen 5 9600X processor (Tray)",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 175.22,
+     "title": "Procesorius AMD Ryzen 5 9600X (100-100001405WOF)",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-7-9700x",
+   "category": "CPU",
+   "name": "AMD Ryzen 7 9700X (AM5)",
+   "keywords": [
+    "r7 9700x",
+    "9700x"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])9700x(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 253.99,
+     "title": "Procesorius AMD Ryzen 7 9700X 8C/16T, 3.8-5.5GHz, AM5, OEM",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 239.0,
+     "title": "CPU AMD Ryzen 7 9700X Granite Ridge AM5 OEM 100-000001404",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 236.65,
+     "title": "CPU AMD Ryzen 7 9700X Granite Ridge AM5 OEM 100-000001404",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-7-9800x3d",
+   "category": "CPU",
+   "name": "AMD Ryzen 7 9800X3D (AM5)",
+   "keywords": [
+    "r7 9800x3d",
+    "9800x3d"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])9800x3d(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 418.99,
+     "title": "Procesorius AMD Ryzen 7 9800X3D 4.7 GHz 96 MB L3 AM5 Tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 408.4,
+     "title": "CPU AMD Desktop Ryzen 7 R7-9800X3D (AM5)",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 401.12,
+     "title": "AMD Ryzen 7 9800X3D procesorius 4,7 GHz 96 MB L3 dėklas",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-7-9850x3d",
+   "category": "CPU",
+   "name": "AMD Ryzen 7 9850X3D (AM5)",
+   "keywords": [
+    "r7 9850x3d",
+    "9850x3d"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])9850x3d(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 458.99,
+     "title": "AMD Ryzen 7 9850X3D 8C/16T, 4,7 GHz, 96 MB L3, AM5, Tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 518.0,
+     "title": "AMD Ryzen 7 9850X3D 8C/16T AM5 Tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 475.39,
+     "title": "AMD Ryzen 7 9850X3D (5.6GHz, 104MB, 120W, AM5) dėžutė",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-9-9950x",
+   "category": "CPU",
+   "name": "AMD Ryzen 9 9950X (AM5)",
+   "keywords": [
+    "r9 9950x",
+    "9950x"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])9950x(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 460.99,
+     "title": "Procesorius AMD Ryzen 9 9950X 4,3 GHz 16 branduolių AM5",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 480.3,
+     "title": "AMD Ryzen 9 9950X processor",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-amd-ryzen-9-9950x3d",
+   "category": "CPU",
+   "name": "AMD Ryzen 9 9950X3D (AM5)",
+   "keywords": [
+    "r9 9950x3d",
+    "9950x3d"
+   ],
+   "live": {
+    "all": [
+     "ryzen",
+     "(?<![a-z0-9])9950x3d(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 636.99,
+     "title": "AMD Ryzen 9 9950X3D 16 branduolių, 4,3/5,7 GHz, AM5, Tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 684.1,
+     "title": "CPU AMD Desktop Ryzen 9 9950X3D (AM5)",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-intel-core-i3-12100f",
+   "category": "CPU",
+   "name": "Intel Core i3-12100F (LGA1700)",
+   "keywords": [
+    "i3 12100f",
+    "12100f"
+   ],
+   "live": {
+    "all": [
+     "(intel|core)",
+     "(?<![a-z0-9])12100f(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 89.99,
+     "title": "Intel Core i3 12100F, 4 branduoliai, LGA1700, Tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 84.8,
+     "title": "Intel Core i3-12100F 3.3GHz LGA1700",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-intel-core-i5-14400f",
+   "category": "CPU",
+   "name": "Intel Core i5-14400F (LGA1700)",
+   "keywords": [
+    "i5 14400f",
+    "14400f"
+   ],
+   "live": {
+    "all": [
+     "(intel|core)",
+     "(?<![a-z0-9])14400f(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 128.98,
+     "title": "Procesorius Intel Core i5-14400F 2,5 GHz 10 branduolių LGA 1700",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-intel-core-i5-14600kf",
+   "category": "CPU",
+   "name": "Intel Core i5-14600KF (LGA1700)",
+   "keywords": [
+    "i5 14600kf",
+    "14600kf"
+   ],
+   "live": {
+    "all": [
+     "(intel|core)",
+     "(?<![a-z0-9])14600kf(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 216.99,
+     "title": "Procesorius Intel Core i5-14600KF 3,5 GHz 14 branduolių LGA 1700",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 268.58,
+     "title": "Intel Core i5-14600KF (iki 5.30 GHz, 24MB, LGA1700) box",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-intel-core-i7-13700kf",
+   "category": "CPU",
+   "name": "Intel Core i7-13700KF (LGA1700)",
+   "keywords": [
+    "i7 13700kf",
+    "13700kf"
+   ],
+   "live": {
+    "all": [
+     "(intel|core)",
+     "(?<![a-z0-9])13700kf(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 294.99,
+     "title": "Procesorius Intel Core i7-13700KF 5,4 GHz 16 branduolių LGA 1700",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 307.6,
+     "title": "Intel Core i7-13700KF processor",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-intel-core-i7-14700k",
+   "category": "CPU",
+   "name": "Intel Core i7-14700K (LGA1700)",
+   "keywords": [
+    "i7 14700k",
+    "14700k"
+   ],
+   "live": {
+    "all": [
+     "(intel|core)",
+     "(?<![a-z0-9])14700k(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 351.99,
+     "title": "Intel Core i7-14700K procesorius 5,6 GHz, 20 branduolių, LGA 1700",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-245k",
+   "category": "CPU",
+   "name": "Intel Core Ultra 5 245K (LGA1851)",
+   "keywords": [
+    "ultra 5 245k",
+    "245k",
+    "core ultra 5"
+   ],
+   "live": {
+    "all": [
+     "(intel|core)",
+     "(?<![a-z0-9])245k(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 199.99,
+     "title": "Intel Core Ultra 5 245K, 14 branduolių, LGA1851, Tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-intel-core-ultra-7-265k",
+   "category": "CPU",
+   "name": "Intel Core Ultra 7 265K (LGA1851)",
+   "keywords": [
+    "ultra 7 265k",
+    "265k",
+    "core ultra 7"
+   ],
+   "live": {
+    "all": [
+     "(intel|core)",
+     "(?<![a-z0-9])265k(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 302.99,
+     "title": "Intel Core Ultra 7 265K, 20 branduolių, FCLGA1851, Tray",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cpu-intel-core-ultra-9-285k",
+   "category": "CPU",
+   "name": "Intel Core Ultra 9 285K (LGA1851)",
+   "keywords": [
+    "ultra 9 285k",
+    "285k",
+    "core ultra 9"
+   ],
+   "live": {
+    "all": [
+     "(intel|core)",
+     "(?<![a-z0-9])285k(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 556.99,
+     "title": "Intel Core Ultra 9 285K 3,5 GHz 24 branduoliai, FCLGA1851",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-3050",
+   "category": "GPU",
+   "name": "GeForce RTX 3050 (cheapest card)",
+   "keywords": [
+    "rtx 3050",
+    "3050"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*3050(?!\\s*ti)(?!\\s*super)(?!\\d)"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 436.3,
+     "title": "Asus Dual GeForce RTX 3050 V2 OC Edition 8GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 325.99,
+     "title": "ASUS Dual GeForce RTX 3050 OC Edition 6GB GDDR6",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-3060-12gb",
+   "category": "GPU",
+   "name": "GeForce RTX 3060 12GB (cheapest card)",
+   "keywords": [
+    "rtx 3060",
+    "3060"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*3060(?!\\s*ti)(?!\\s*super)(?!\\d)",
+     "(?<!\\d)12\\s*gb"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 571.9,
+     "title": "Manli RTX 3060 12GB Twin GDDR6",
+     "in_stock": false,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 526.85,
+     "title": "RTX 3060 12GB INNO3D Twin X2 GDDR6",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-5060-8gb",
+   "category": "GPU",
+   "name": "GeForce RTX 5060 8GB (cheapest card)",
+   "keywords": [
+    "rtx 5060",
+    "5060"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*5060(?!\\s*ti)(?!\\s*super)(?!\\d)"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 595.99,
+     "title": "ASUS Dual GeForce RTX 5060 8 GB GDDR7 OC Edition",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 704.8,
+     "title": "Gigabyte GeForce RTX 5060 OC Low Profile 8G",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-5060-ti-8gb",
+   "category": "GPU",
+   "name": "GeForce RTX 5060 Ti 8GB (cheapest card)",
+   "keywords": [
+    "rtx 5060 ti",
+    "5060ti",
+    "5060 ti 8gb"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*5060\\s*ti",
+     "(?<!\\d)8\\s*g(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)16\\s*g"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 643.99,
+     "title": "INNO3D GeForce RTX 5060 Ti TWIN X2 8 GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 719.2,
+     "title": "GIGABYTE GeForce RTX 5060 Ti EAGLE MAX OC 8G",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 644.21,
+     "title": "Zotac GAMING GeForce RTX 5060 Ti AMP 8GB GDDR7",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-5060-ti-16gb",
+   "category": "GPU",
+   "name": "GeForce RTX 5060 Ti 16GB (cheapest card)",
+   "keywords": [
+    "rtx 5060 ti 16gb",
+    "5060ti",
+    "5060 ti 16gb"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*5060\\s*ti",
+     "(?<!\\d)16\\s*g"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 973.99,
+     "title": "MSI GeForce RTX 5060 Ti 16 GB GDDR7",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 886.78,
+     "title": "ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-5070-12gb",
+   "category": "GPU",
+   "name": "GeForce RTX 5070 12GB (cheapest card)",
+   "keywords": [
+    "rtx 5070",
+    "5070"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*5070(?!\\s*ti)(?!\\s*super)(?!\\d)"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 1111.99,
+     "title": "GIGABYTE GeForce RTX 5070 GAMING OC 12G",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 1040.0,
+     "title": "MSI GeForce RTX 5070 12G VENTUS 2X OC",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 930.0,
+     "title": "MSI GeForce RTX 5070 VENTUS 2X OC 12GB DLSS 4",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-5070-ti-16gb",
+   "category": "GPU",
+   "name": "GeForce RTX 5070 Ti 16GB (cheapest card)",
+   "keywords": [
+    "rtx 5070 ti",
+    "5070ti",
+    "5070 ti"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*5070\\s*ti"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 1762.99,
+     "title": "GIGABYTE GeForce RTX 5070 Ti GAMING OC 16G",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 1828.3,
+     "title": "PALIT NVIDIA GeForce RTX 5070 Ti 16GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 1569.0,
+     "title": "MSI GeForce RTX 5070 Ti 16GB GDDR7 (VENTUS 3X OC)",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-5080-16gb",
+   "category": "GPU",
+   "name": "GeForce RTX 5080 16GB (cheapest card)",
+   "keywords": [
+    "rtx 5080",
+    "5080"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*5080(?!\\s*ti)(?!\\s*super)(?!\\d)"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 2148.74,
+     "title": "INNO3D GeForce RTX 5080 X3 16 GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 2599.5,
+     "title": "MSI GAMING GeForce RTX 5080 16G TRIO",
+     "in_stock": false,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 2371.91,
+     "title": "Gainward GeForce RTX 5080 Phoenix GS 16GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-geforce-rtx-5090-32gb",
+   "category": "GPU",
+   "name": "GeForce RTX 5090 32GB (cheapest card)",
+   "keywords": [
+    "rtx 5090",
+    "5090"
+   ],
+   "live": {
+    "all": [
+     "rtx\\s*5090(?!\\s*ti)(?!\\s*super)(?!\\d)"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 8300.0,
+     "title": "MSI GeForce RTX 5090 Ventus 3X OC",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 8304.36,
+     "title": "INNO3D GeForce RTX 5090 X3 32GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-radeon-rx-7600-8gb",
+   "category": "GPU",
+   "name": "Radeon RX 7600 8GB (cheapest card)",
+   "keywords": [
+    "rx 7600",
+    "7600 gpu",
+    "radeon"
+   ],
+   "live": {
+    "all": [
+     "rx\\s*7600(?!\\s*(xt|gre))(?!\\d)"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 479.99,
+     "title": "ASUS Dual Radeon RX 7600 8 GB GDDR6",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 479.19,
+     "title": "GIGABYTE Radeon RX 7600 GAMING OC 8GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-radeon-rx-9060-xt-16gb",
+   "category": "GPU",
+   "name": "Radeon RX 9060 XT 16GB (cheapest card)",
+   "keywords": [
+    "rx 9060 xt",
+    "9060xt",
+    "radeon"
+   ],
+   "live": {
+    "all": [
+     "rx\\s*9060\\s*xt",
+     "(?<!\\d)16\\s*g"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 761.21,
+     "title": "ASUS Dual Radeon RX 9060 XT 16 GB (White)",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 1002.7,
+     "title": "Gigabyte Radeon RX 9060 XT GAMING OC 16G",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-radeon-rx-9070-gre-12gb",
+   "category": "GPU",
+   "name": "Radeon RX 9070 GRE 12GB (cheapest card)",
+   "keywords": [
+    "rx 9070 gre",
+    "9070 gre",
+    "radeon"
+   ],
+   "live": {
+    "all": [
+     "rx\\s*9070\\s*gre"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 809.99,
+     "title": "Sapphire PULSE Radeon RX 9070 GRE Gaming OC 12 GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 943.4,
+     "title": "ASUS Prime Radeon RX 9070 GRE 12GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-radeon-rx-9070-16gb",
+   "category": "GPU",
+   "name": "Radeon RX 9070 16GB (cheapest card)",
+   "keywords": [
+    "rx 9070",
+    "radeon"
+   ],
+   "live": {
+    "all": [
+     "rx\\s*9070(?!\\s*(xt|gre))(?!\\d)"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 827.99,
+     "title": "ASRock Challenger Radeon RX 9070 16 GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-radeon-rx-9070-xt-16gb",
+   "category": "GPU",
+   "name": "Radeon RX 9070 XT 16GB (cheapest card)",
+   "keywords": [
+    "rx 9070 xt",
+    "9070xt",
+    "radeon"
+   ],
+   "live": {
+    "all": [
+     "rx\\s*9070\\s*xt"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 1146.99,
+     "title": "ASRock Challenger Radeon RX 9070 XT 16 GB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 1170.86,
+     "title": "ASUS Prime Radeon RX 9070 XT 16GB GDDR6",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gpu-intel-arc-b580-12gb",
+   "category": "GPU",
+   "name": "Intel Arc B580 12GB (cheapest card)",
+   "keywords": [
+    "arc b580",
+    "b580",
+    "intel arc"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b580(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 529.99,
+     "title": "ASRock Challenger Intel Arc B580 12 GB OC",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr4-16gb-3200mhz",
+   "category": "RAM",
+   "name": "DDR4 16GB (2x8GB) 3200MHz",
+   "keywords": [
+    "ddr4 16gb",
+    "16gb ddr4"
+   ],
+   "live": {
+    "all": [
+     "(ddr4|\\bf4-)",
+     "(?<!\\d)(16\\s*gb?|2\\s*x\\s*8\\s*gb?)",
+     "(?<!\\d)3200(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)32\\s*gb",
+     "(?<!\\d)64\\s*gb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 132.99,
+     "title": "G.SKILL F4-3200C16D-16GIS DDR4 16GB (2x8GB) 3200MHz CL16",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 134.2,
+     "title": "G.Skill Aegis F4-3200C16D-16GIS",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 132.89,
+     "title": "G.Skill Aegis 2x8 GB DDR4 3200 MHz",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr4-32gb-3200mhz",
+   "category": "RAM",
+   "name": "DDR4 32GB (2x16GB) 3200MHz",
+   "keywords": [
+    "ddr4 32gb",
+    "32gb ddr4"
+   ],
+   "live": {
+    "all": [
+     "(ddr4|\\bf4-)",
+     "(?<!\\d)(32\\s*gb?|2\\s*x\\s*16\\s*gb?)",
+     "(?<!\\d)3200(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)64\\s*gb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 265.99,
+     "title": "Patriot Viper Steel PVS432G320C6K DDR4 32GB (2x16GB) 3200MHz CL16",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr4-32gb-3600mhz",
+   "category": "RAM",
+   "name": "DDR4 32GB (2x16GB) 3600MHz",
+   "keywords": [
+    "ddr4 32gb",
+    "32gb ddr4"
+   ],
+   "live": {
+    "all": [
+     "(ddr4|\\bf4-)",
+     "(?<!\\d)(32\\s*gb?|2\\s*x\\s*16\\s*gb?)",
+     "(?<!\\d)3600(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)64\\s*gb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 290.99,
+     "title": "G.Skill Ripjaws V DDR4 32GB (2x16GB) 3600MHz CL18",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 282.5,
+     "title": "G.Skill Ripjaws V 32 GB DDR4 3600 MHz",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 364.99,
+     "title": "Kingston 32GB 3600MHz DDR4 CL18 Fury Beast Black",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-16gb-6000mhz",
+   "category": "RAM",
+   "name": "DDR5 16GB (2x8GB) 6000MHz",
+   "keywords": [
+    "ddr5 16gb",
+    "16gb ddr5"
+   ],
+   "live": {
+    "all": [
+     "(ddr5|\\bz5\\b|\\bf5-|viper venom|pvv5)",
+     "(?<!\\d)(16\\s*gb?|2\\s*x\\s*8\\s*gb?)",
+     "(?<!\\d)6000(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)32\\s*gb",
+     "(?<!\\d)64\\s*gb",
+     "(?<!\\d)96\\s*gb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 305.99,
+     "title": "Patriot PVV516G600C36K Viper Venom DDR5 16GB (2x8GB) 6000MHz",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-32gb-6000mhz",
+   "category": "RAM",
+   "name": "DDR5 32GB (2x16GB) 6000MHz",
+   "keywords": [
+    "ddr5 32gb",
+    "32gb ddr5"
+   ],
+   "live": {
+    "all": [
+     "(ddr5|\\bz5\\b|\\bf5-|viper venom|pvv5)",
+     "(?<!\\d)(32\\s*gb?|2\\s*x\\s*16\\s*gb?)",
+     "(?<!\\d)6000(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)64\\s*gb",
+     "(?<!\\d)96\\s*gb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 552.99,
+     "title": "Patriot Viper Venom DDR5-6000 32GB (2x16GB) PVV532G600C36K",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 564.5,
+     "title": "PATRIOT VIPER VENOM DDR5 32GB 2x16GB 6000MT/s EXPO",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 589.99,
+     "title": "Patriot Viper Venom 32GB (2x16GB) DDR5 6000MT/s UDIMM",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-32gb-6400mhz",
+   "category": "RAM",
+   "name": "DDR5 32GB (2x16GB) 6400MHz",
+   "keywords": [
+    "ddr5 32gb",
+    "32gb ddr5"
+   ],
+   "live": {
+    "all": [
+     "(ddr5|\\bz5\\b|\\bf5-|viper venom|pvv5)",
+     "(?<!\\d)(32\\s*gb?|2\\s*x\\s*16\\s*gb?)",
+     "(?<!\\d)6400(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)64\\s*gb",
+     "(?<!\\d)96\\s*gb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 499.99,
+     "title": "Patriot Viper Venom PVV532G640C32K DDR5 32GB (2x16GB) 6400MHz",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 699.43,
+     "title": "G.Skill Trident Z5 Neo 32GB 6400MHz RGB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-64gb-6000mhz",
+   "category": "RAM",
+   "name": "DDR5 64GB (2x32GB) 6000MHz",
+   "keywords": [
+    "ddr5 64gb",
+    "64gb ddr5"
+   ],
+   "live": {
+    "all": [
+     "(ddr5|\\bz5\\b|\\bf5-|viper venom|pvv5)",
+     "(?<!\\d)(64\\s*gb?|2\\s*x\\s*32\\s*gb?)",
+     "(?<!\\d)6000(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)96\\s*gb",
+     "(?<!\\d)128\\s*gb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 1372.99,
+     "title": "G.Skill Flare X5 64 GB DDR5 6000 MHz",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-64gb-6400mhz",
+   "category": "RAM",
+   "name": "DDR5 64GB (2x32GB) 6400MHz",
+   "keywords": [
+    "ddr5 64gb",
+    "64gb ddr5"
+   ],
+   "live": {
+    "all": [
+     "(ddr5|\\bz5\\b|\\bf5-|viper venom|pvv5)",
+     "(?<!\\d)(64\\s*gb?|2\\s*x\\s*32\\s*gb?)",
+     "(?<!\\d)6400(?!\\d)"
+    ],
+    "not": [
+     "(?<!\\d)96\\s*gb",
+     "(?<!\\d)128\\s*gb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 1515.0,
+     "title": "Patriot Viper Venom PVV564G640C32K",
+     "in_stock": false,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 1442.74,
+     "title": "Corsair Vengeance RGB DDR5 64GB (2x32GB) 6400 CL32",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-msi-a520m-a-pro",
+   "category": "Motherboard",
+   "name": "MSI A520M-A PRO (AM4)",
+   "keywords": [
+    "a520",
+    "am4 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])a520m(?![a-z0-9])",
+     "(?<![a-z0-9])pro(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 63.0,
+     "title": "MSI A520M-A PRO",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 61.54,
+     "title": "MSI A520M-A PRO",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-gigabyte-b550m-aorus-elite",
+   "category": "Motherboard",
+   "name": "Gigabyte B550M AORUS ELITE (AM4)",
+   "keywords": [
+    "b550",
+    "am4 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b550m(?![a-z0-9])",
+     "(?<![a-z0-9])aorus(?![a-z0-9])",
+     "(?<![a-z0-9])elite(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])ax(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 115.2,
+     "title": "GIGABYTE B550M AORUS ELITE",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 104.5,
+     "title": "Gigabyte B550M AORUS Elite",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-msi-b550m-pro-vdh-wifi",
+   "category": "Motherboard",
+   "name": "MSI B550M PRO-VDH WIFI (AM4)",
+   "keywords": [
+    "b550",
+    "am4 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b550m(?![a-z0-9])",
+     "(?<![a-z0-9])vdh(?![a-z0-9])",
+     "(?<![a-z0-9])wi-?fi(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 126.05,
+     "title": "MSI B550M PRO-VDH WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 128.1,
+     "title": "MSI B550M PRO-VDH WiFi",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 128.78,
+     "title": "MSI B550M PRO-VDH Wi-Fi",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-gigabyte-b650-eagle-ax",
+   "category": "Motherboard",
+   "name": "Gigabyte B650 EAGLE AX (AM5)",
+   "keywords": [
+    "b650",
+    "am5 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b650(?![a-z0-9])",
+     "(?<![a-z0-9])eagle(?![a-z0-9])",
+     "(?<![a-z0-9])ax(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 134.99,
+     "title": "Gigabyte B650 EAGLE AX",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 134.36,
+     "title": "Gigabyte B650 EAGLE AX",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-asus-tuf-gaming-b650-plus-wifi",
+   "category": "Motherboard",
+   "name": "ASUS TUF GAMING B650-PLUS WIFI (AM5)",
+   "keywords": [
+    "b650",
+    "am5 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])tuf(?![a-z0-9])",
+     "(?<![a-z0-9])b650(?![a-z0-9])",
+     "(?<![a-z0-9])plus(?![a-z0-9])",
+     "(?<![a-z0-9])wi-?fi(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 160.99,
+     "title": "ASUS TUF GAMING B650-PLUS WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-msi-b850-gaming-plus-wifi",
+   "category": "Motherboard",
+   "name": "MSI B850 GAMING PLUS WIFI (AM5)",
+   "keywords": [
+    "b850",
+    "am5 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b850(?![a-z0-9])",
+     "(?<![a-z0-9])gaming(?![a-z0-9])",
+     "(?<![a-z0-9])plus(?![a-z0-9])",
+     "(?<![a-z0-9])wifi(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])wifi6e(?![a-z0-9])",
+     "(?<![a-z0-9])b850m(?![a-z0-9])",
+     "(?<![a-z0-9])tuf(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 182.98,
+     "title": "MSI B850 GAMING PLUS WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 186.11,
+     "title": "MSI B850 GAMING PLUS WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-asus-tuf-gaming-b850-plus-wifi",
+   "category": "Motherboard",
+   "name": "ASUS TUF GAMING B850-PLUS WIFI (AM5)",
+   "keywords": [
+    "b850",
+    "am5 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])tuf(?![a-z0-9])",
+     "(?<![a-z0-9])b850(?![a-z0-9])",
+     "(?<![a-z0-9])plus(?![a-z0-9])",
+     "(?<![a-z0-9])wifi(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 214.99,
+     "title": "ASUS TUF GAMING B850-PLUS WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 199.4,
+     "title": "ASUS TUF GAMING B850-PLUS WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-gigabyte-b850-aorus-elite-wifi7",
+   "category": "Motherboard",
+   "name": "Gigabyte B850 AORUS ELITE WIFI7 (AM5)",
+   "keywords": [
+    "b850",
+    "aorus",
+    "am5 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b850(?![a-z0-9])",
+     "(?<![a-z0-9])aorus(?![a-z0-9])",
+     "(?<![a-z0-9])elite(?![a-z0-9])",
+     "(?<![a-z0-9])wifi7(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])ice(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 215.5,
+     "title": "GIGABYTE B850 AORUS ELITE WIFI7",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-msi-mag-b850-tomahawk-wifi",
+   "category": "Motherboard",
+   "name": "MSI MAG B850 TOMAHAWK WIFI (AM5)",
+   "keywords": [
+    "b850",
+    "tomahawk",
+    "am5 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b850(?![a-z0-9])",
+     "(?<![a-z0-9])tomahawk(?![a-z0-9])",
+     "(?<![a-z0-9])wifi(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])max(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 249.99,
+     "title": "MSI MAG B850 TOMAHAWK WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-msi-x870e-gaming-plus-wifi",
+   "category": "Motherboard",
+   "name": "MSI X870E GAMING PLUS WIFI (AM5)",
+   "keywords": [
+    "x870e",
+    "am5 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])x870e(?![a-z0-9])",
+     "(?<![a-z0-9])gaming(?![a-z0-9])",
+     "(?<![a-z0-9])plus(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 246.14,
+     "title": "MSI X870E GAMING PLUS WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-gigabyte-b760-gaming-x-ddr4",
+   "category": "Motherboard",
+   "name": "Gigabyte B760 GAMING X DDR4 (LGA1700)",
+   "keywords": [
+    "b760",
+    "lga1700 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b760(?![a-z0-9])",
+     "(?<![a-z0-9])gaming(?![a-z0-9])",
+     "(?<![a-z0-9])x(?![a-z0-9])",
+     "(?<![a-z0-9])ddr4(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 144.99,
+     "title": "GIGABYTE B760 GAMING X DDR4 GEN5",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 146.4,
+     "title": "GIGABYTE B760 Gaming X DDR4 Gen5",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-asus-tuf-gaming-b760-plus-wifi",
+   "category": "Motherboard",
+   "name": "ASUS TUF GAMING B760-PLUS WIFI (LGA1700)",
+   "keywords": [
+    "b760",
+    "lga1700 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])tuf(?![a-z0-9])",
+     "(?<![a-z0-9])b760(?![a-z0-9])",
+     "(?<![a-z0-9])plus(?![a-z0-9])",
+     "(?<![a-z0-9])wifi(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 157.99,
+     "title": "ASUS TUF Gaming B760-Plus WIFI",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-msi-pro-b860m-p-wifi6e",
+   "category": "Motherboard",
+   "name": "MSI PRO B860M-P WIFI6E (LGA1851)",
+   "keywords": [
+    "b860",
+    "lga1851 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])b860m(?![a-z0-9])",
+     "(?<![a-z0-9])p(?![a-z0-9])",
+     "(?<![a-z0-9])wifi6e(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 150.78,
+     "title": "MSI PRO B860M-P WIFI6E",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mb-asus-tuf-gaming-b860m-plus",
+   "category": "Motherboard",
+   "name": "ASUS TUF GAMING B860M-PLUS (LGA1851)",
+   "keywords": [
+    "b860",
+    "lga1851 motherboard"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])tuf(?![a-z0-9])",
+     "(?<![a-z0-9])b860m(?![a-z0-9])",
+     "(?<![a-z0-9])plus(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])wifi(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 195.92,
+     "title": "ASUS TUF GAMING B860M-PLUS",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cool-deepcool-ag400-g2",
+   "category": "Cooler",
+   "name": "Deepcool AG400 G2",
+   "keywords": [
+    "ag400",
+    "air cooler",
+    "tower cooler"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])ag400(?![a-z0-9])",
+     "(?<![a-z0-9])g2(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])argb(?![a-z0-9])",
+     "(?<![a-z0-9])led(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 20.5,
+     "title": "Deepcool CPU Cooler AG400 G2 Black",
+     "in_stock": true,
+     "checked": "2026-11-30"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 22.53,
+     "title": "Deepcool AG400 G2",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cool-arctic-freezer-36",
+   "category": "Cooler",
+   "name": "ARCTIC Freezer 36",
+   "keywords": [
+    "freezer 36",
+    "air cooler",
+    "tower cooler"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])freezer(?![a-z0-9])",
+     "(?<![a-z0-9])36(?![a-z0-9])"
+    ],
+    "not": [
+     "36\\s*-?\\s*s\\b",
+     "liquid"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 23.0,
+     "title": "ARCTIC Freezer 36",
+     "in_stock": true,
+     "checked": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "cool-thermalright-peerless-assassin-120-se",
+   "category": "Cooler",
+   "name": "Thermalright Peerless Assassin 120 SE",
+   "keywords": [
+    "peerless assassin",
+    "air cooler",
+    "dual tower"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])peerless(?![a-z0-9])",
+     "(?<![a-z0-9])assassin(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 38.61,
+     "title": "Thermalright Peerless Assassin 120 SE",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cool-thermalright-phantom-spirit-120-se",
+   "category": "Cooler",
+   "name": "Thermalright Phantom Spirit 120 SE",
+   "keywords": [
+    "phantom spirit",
+    "air cooler",
+    "dual tower"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])phantom(?![a-z0-9])",
+     "(?<![a-z0-9])spirit(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 51.99,
+     "title": "Thermalright Phantom Spirit 120 SE",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cool-deepcool-ak620-digital-se",
+   "category": "Cooler",
+   "name": "DeepCool AK620 Digital SE",
+   "keywords": [
+    "ak620",
+    "air cooler",
+    "dual tower"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])ak620(?![a-z0-9])",
+     "(?<![a-z0-9])digital(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 53.77,
+     "title": "DeepCool AK620 Digital SE",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "cool-arctic-liquid-freezer-iii-pro-240",
+   "category": "Cooler",
+   "name": "ARCTIC Liquid Freezer III Pro 240",
+   "keywords": [
+    "liquid freezer",
+    "aio 240",
+    "aio",
+    "water cooling"
+   ],
+   "live": {
+    "all": [
+     "liquid freezer iii",
+     "(?<![a-z0-9])pro(?![a-z0-9])",
+     "(?<![a-z0-9])240(?![a-z0-9])"
+    ],
+    "not": [
+     "a-?rgb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 63.6,
+     "title": "ARCTIC Liquid Freezer III Pro 240",
+     "in_stock": true,
+     "checked": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "cool-arctic-liquid-freezer-iii-pro-360",
+   "category": "Cooler",
+   "name": "ARCTIC Liquid Freezer III Pro 360",
+   "keywords": [
+    "liquid freezer",
+    "aio 360",
+    "aio",
+    "water cooling"
+   ],
+   "live": {
+    "all": [
+     "liquid freezer iii",
+     "(?<![a-z0-9])pro(?![a-z0-9])",
+     "(?<![a-z0-9])360(?![a-z0-9])"
+    ],
+    "not": [
+     "a-?rgb"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 77.3,
+     "title": "ARCTIC Liquid Freezer III Pro 360",
+     "in_stock": true,
+     "checked": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "cool-deepcool-lt360-wh-argb",
+   "category": "Cooler",
+   "name": "DeepCool LT360 WH ARGB",
+   "keywords": [
+    "lt360",
+    "aio 360",
+    "aio",
+    "water cooling"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])lt360(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 83.43,
+     "title": "Deepcool LT360 WH ARGB",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ssd-kingston-nv3-1tb-nvme-pcie-4-0",
+   "category": "SSD",
+   "name": "Kingston NV3 1TB NVMe PCIe 4.0",
+   "keywords": [
+    "nv3",
+    "kingston ssd",
+    "nvme 1tb"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])nv3(?![a-z0-9])",
+     "(?<!\\d)(1\\s*tb|1000\\s*gb?)"
+    ],
+    "not": [
+     "(?<![a-z0-9])2230(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 154.99,
+     "title": "Kingston NV3 1 TB M.2 2280 NVMe PCIe 4.0 (SNV3S/1000G)",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 156.4,
+     "title": "Kingston Technology NV3 (1000 GB)",
+     "in_stock": true,
+     "checked": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "id": "ssd-lexar-nm620-1tb-nvme-pcie-3-0",
+   "category": "SSD",
+   "name": "Lexar NM620 1TB NVMe PCIe 3.0",
+   "keywords": [
+    "nm620",
+    "lexar",
+    "nvme 1tb"
+   ],
+   "live": {
+    "all": [
+     "nm620",
+     "(?<!\\d)(1\\s*tb|1000\\s*gb?)"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 153.98,
+     "title": "Lexar NM620 1 TB M.2 2280 NVMe PCIe Gen3",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 181.1,
+     "title": "Lexar M.2 NVMe SSD LNM620 1000 GB",
+     "in_stock": true,
+     "checked": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "id": "ssd-crucial-p310-1tb-nvme-pcie-4-0",
+   "category": "SSD",
+   "name": "Crucial P310 1TB NVMe PCIe 4.0",
+   "keywords": [
+    "p310",
+    "crucial",
+    "nvme 1tb"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])p310(?![a-z0-9])",
+     "(?<!\\d)(1\\s*tb|1000\\s*gb?)"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 170.99,
+     "title": "Crucial P310 1 TB M.2 NVMe PCIe 4.0",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 195.0,
+     "title": "Crucial P310 1TB M.2 PCIe Gen4",
+     "in_stock": true,
+     "checked": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "id": "ssd-samsung-990-pro-1tb-nvme-pcie-4-0",
+   "category": "SSD",
+   "name": "Samsung 990 PRO 1TB NVMe PCIe 4.0",
+   "keywords": [
+    "990 pro",
+    "samsung ssd",
+    "nvme 1tb"
+   ],
+   "live": {
+    "all": [
+     "990\\s*pro",
+     "(?<!\\d)(1\\s*tb|1000\\s*gb?)"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 250.99,
+     "title": "Samsung 990 PRO 1 TB M.2 PCIe 4.0 NVMe",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ssd-lexar-nq790-2tb-nvme-pcie-4-0",
+   "category": "SSD",
+   "name": "Lexar NQ790 2TB NVMe PCIe 4.0",
+   "keywords": [
+    "nq790",
+    "lexar",
+    "nvme 2tb"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])nq790(?![a-z0-9])",
+     "(?<!\\d)(2\\s*tb|2000\\s*gb?)"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 311.99,
+     "title": "LEXAR NQ790 2 TB PCIe Gen4 M.2 2280",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 360.0,
+     "title": "Lexar NQ790 2000 GB, PCIe Gen4x4",
+     "in_stock": true,
+     "checked": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "id": "ssd-samsung-990-pro-2tb-nvme-pcie-4-0",
+   "category": "SSD",
+   "name": "Samsung 990 PRO 2TB NVMe PCIe 4.0",
+   "keywords": [
+    "990 pro",
+    "samsung ssd",
+    "nvme 2tb"
+   ],
+   "live": {
+    "all": [
+     "990\\s*pro",
+     "(?<!\\d)(2\\s*tb|2000\\s*gb?)"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 454.99,
+     "title": "Samsung 990 PRO 2 TB M.2 PCIe 4.0 NVMe",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "psu-corsair-rm650e-650w-80-gold",
+   "category": "PSU",
+   "name": "Corsair RM650e 650W 80+ Gold",
+   "keywords": [
+    "650w",
+    "rm650e"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])rm650e(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 85.69,
+     "title": "CORSAIR RMe RM650e 650W ATX",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 92.85,
+     "title": "CORSAIR RMe RM650e 650 W ATX 3.1",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "psu-gigabyte-ud750gm-pg5-v2-750w-80-gold",
+   "category": "PSU",
+   "name": "Gigabyte UD750GM PG5 V2 750W 80+ Gold",
+   "keywords": [
+    "750w",
+    "ud750gm"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])ud750gm(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 85.99,
+     "title": "GIGABYTE UD750GM PG5 V2 750W ATX 3.1",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 80.8,
+     "title": "GIGABYTE UD750GM PG5 V2 750W",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "psu-msi-mag-a750gl-pcie5-ii-750w-80-gold",
+   "category": "PSU",
+   "name": "MSI MAG A750GL PCIE5 II 750W 80+ Gold",
+   "keywords": [
+    "750w",
+    "a750gl"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])a750gl(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 110.4,
+     "title": "MSI MAG A750GL PCIE5 II 750 W",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "psu-deepcool-pn850m-850w-80-gold",
+   "category": "PSU",
+   "name": "DeepCool PN850M 850W 80+ Gold",
+   "keywords": [
+    "850w",
+    "pn850m"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])pn850m(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 84.99,
+     "title": "Deepcool PN850M 850W ATX",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "psu-corsair-rm850e-850w-80-gold",
+   "category": "PSU",
+   "name": "Corsair RM850e 850W 80+ Gold",
+   "keywords": [
+    "850w",
+    "rm850e"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])rm850e(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 134.99,
+     "title": "CORSAIR RM850e 850W ATX 3.1",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "psu-be-quiet-pure-power-13-m-850w-80-gold",
+   "category": "PSU",
+   "name": "be quiet! Pure Power 13 M 850W 80+ Gold",
+   "keywords": [
+    "850w",
+    "pure power"
+   ],
+   "live": {
+    "all": [
+     "pure power 13",
+     "(?<![a-z0-9])850w?(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 134.99,
+     "title": "be quiet! Pure Power 13 M 850W ATX",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "RPC.lt",
+     "price": 140.3,
+     "title": "be quiet! Pure Power 13 M 850W",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "psu-corsair-rm850x-850w-80-gold",
+   "category": "PSU",
+   "name": "Corsair RM850x 850W 80+ Gold",
+   "keywords": [
+    "850w",
+    "rm850x"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])rm850x(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])shift(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 150.99,
+     "title": "CORSAIR RM850x 850W ATX 24-pin juodas",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 150.51,
+     "title": "Corsair RM850x 850W",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "psu-corsair-rm1000e-1000w-80-gold",
+   "category": "PSU",
+   "name": "Corsair RM1000e 1000W 80+ Gold",
+   "keywords": [
+    "1000w",
+    "rm1000e"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])rm1000e(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "ITwork",
+     "price": 167.99,
+     "title": "CORSAIR RMe RM1000e 1000W ATX 3.1",
+     "in_stock": true,
+     "checked": "2026-12-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 148.02,
+     "title": "Corsair RMe RM1000e 1000 W ATX",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "case-cooler-master-q300l-v2",
+   "category": "Case",
+   "name": "Cooler Master Q300L V2",
+   "keywords": [
+    "q300l",
+    "matx case"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])q300l(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 41.3,
+     "title": "Cooler Master Mini Tower Q300L V2 (Juodas)",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "case-darkflash-ds900-7-argb-fans",
+   "category": "Case",
+   "name": "Darkflash DS900 + 7 ARGB fans",
+   "keywords": [
+    "ds900",
+    "darkflash",
+    "atx case"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])ds900(?![a-z0-9])",
+     "(?<!\\d)7\\s*(x\\s*)?(argb|ventil|fan)"
+    ],
+    "not": [
+     "air",
+     "ds900w"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 82.5,
+     "title": "Darkflash DS900 computer case (black) + 7 ARGB fans",
+     "in_stock": true,
+     "checked": "2026-10-07"
+    },
+    {
+     "shop": "Varle.lt",
+     "price": 80.29,
+     "title": "Darkflash DS900 kompiuterio dėklas + 7 ARGB ventiliatoriai",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "case-corsair-3200d-rs-mid-tower",
+   "category": "Case",
+   "name": "Corsair 3200D RS Mid-Tower",
+   "keywords": [
+    "3200d",
+    "atx case"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])3200d(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "RPC.lt",
+     "price": 73.7,
+     "title": "Corsair PC Case 3200D RS Smoke Mid-Tower",
+     "in_stock": true,
+     "checked": "2026-10-07"
+    }
+   ]
+  },
+  {
+   "id": "case-deepcool-ch560-digital",
+   "category": "Case",
+   "name": "DeepCool CH560 Digital",
+   "keywords": [
+    "ch560",
+    "atx case"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])ch560(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 74.39,
+     "title": "Deepcool CH560 Digital MID TOWER CASE, Baltas",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "case-corsair-icue-link-3500x-rgb",
+   "category": "Case",
+   "name": "Corsair iCUE LINK 3500X RGB",
+   "keywords": [
+    "3500x",
+    "atx case",
+    "panoramic"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])3500x(?![a-z0-9])"
+    ],
+    "not": []
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 113.02,
+     "title": "Corsair PC Case iCUE LINK 3500X RGB Mid-Tower ATX",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "case-lian-li-o11-vision-compact",
+   "category": "Case",
+   "name": "Lian Li O11 Vision Compact",
+   "keywords": [
+    "o11 vision",
+    "o11",
+    "atx case",
+    "panoramic"
+   ],
+   "live": {
+    "all": [
+     "o11\\s*vision",
+     "(?<![a-z0-9])compact(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 119.0,
+     "title": "Lian Li O11 Vision Compact, Baltas",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "case-fractal-design-north-momentum-edition",
+   "category": "Case",
+   "name": "Fractal Design North Momentum Edition",
+   "keywords": [
+    "fractal north",
+    "atx case"
+   ],
+   "live": {
+    "all": [
+     "(?<![a-z0-9])north(?![a-z0-9])",
+     "(?<![a-z0-9])momentum(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])xl(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 125.78,
+     "title": "Fractal Design North Momentum Edition MIDI ATX",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "case-lian-li-o11-dynamic-evo",
+   "category": "Case",
+   "name": "Lian Li O11 Dynamic EVO",
+   "keywords": [
+    "o11 dynamic",
+    "o11",
+    "atx case",
+    "panoramic"
+   ],
+   "live": {
+    "all": [
+     "(o11\\s*dynamic|o11dx)",
+     "(?<![a-z0-9])evo(?![a-z0-9])"
+    ],
+    "not": [
+     "(?<![a-z0-9])xl(?![a-z0-9])",
+     "(?<![a-z0-9])rgb(?![a-z0-9])"
+    ]
+   },
+   "offers": [
+    {
+     "shop": "Varle.lt",
+     "price": 136.68,
+     "title": "Lian Li O11 Dynamic EVO PC-O11DX Midi Tower Juodas",
+     "in_stock": true,
+     "checked": "2026-11-29"
+    }
+   ]
+  }
+ ]
+}
